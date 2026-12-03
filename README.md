@@ -1,4 +1,4 @@
-# Practical Task 7 — Batch Prediction Pipeline
+# Practical Task 7 - Batch Prediction Pipeline
 
 A batch prediction pipeline that works like a small real-world ML system:
 
